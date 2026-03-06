@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senai Cimatec - Fullstack</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #e9ecef;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        /* Passo 2: Cabeçalho com destaque visual [cite: 11, 12] */
+        .hero-section {
+            background: linear-gradient(135deg, #004494 0%, #007bff 100%);
+            color: white;
+            padding: 100px 0;
+            border-bottom: 5px solid #ffca28; /* Detalhe visual Senai */
+        }
+
+        /* Passo 4: Componentes enriquecidos (Cards com Hover) [cite: 20, 21] */
+        .card {
+            border: none;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+        }
+
+        .btn-custom {
+            border-radius: 30px;
+            padding: 10px 25px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background-color: #004494;">
+        <div class="container">
+            <a class="navbar-brand" href="#">SENAI CIMATEC</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Atividades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <span class="badge bg-warning text-dark mb-3">ATIVIDADE DE FIXAÇÃO</span>
+            <h1 class="display-3 fw-bold">Desenvolvimento Fullstack</h1>
+            <p class="lead mb-4">Construindo interfaces responsivas e profissionais com o ecossistema Bootstrap.</p>
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                <a href="#grid" class="btn btn-warning btn-lg px-4 gap-3 fw-bold">Começar Agora</a>
+                <button type="button" class="btn btn-outline-light btn-lg px-4">Ver Documentação</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5 py-5" id="grid">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Nossos Pilares</h2>
+            <div class="mx-auto" style="width: 60px; height: 4px; background: #007bff;"></div>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-12 col-md-4">
+                <div class="card h-100 p-3">
+                    <div class="card-body">
+                        <div class="mb-3 text-primary"><i class="bi bi-grid-3x3-gap" style="font-size: 2rem;"></i></div>
+                        <h4 class="card-title fw-bold">Grid System</h4>
+                        <p class="card-text text-muted">Layouts flexíveis que se adaptam perfeitamente a qualquer dispositivo.</p>
+                        <a href="#" class="btn btn-primary btn-custom">Explorar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 p-3">
+                    <div class="card-body text-white bg-primary rounded-4">
+                        <h4 class="card-title fw-bold text-white">Componentes</h4>
+                        <p class="card-text">Cards, botões e alertas prontos para uso em sistemas reais do mercado.</p>
+                        <a href="#" class="btn btn-light btn-custom">Ver mais</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="card h-100 p-3 shadow">
+                    <div class="card-body">
+                        <h4 class="card-title fw-bold">Responsividade</h4>
+                        <p class="card-text text-muted">Garantia de uma experiência de usuário (UX) consistente e funcional.</p>
+                        <a href="#" class="btn btn-outline-primary btn-custom">Testar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white py-5 mt-auto">
+        <div class="container text-center">
+            <p class="mb-1 fw-bold">Senai Cimatec - Unidade Curricular: Desenvolvimento Fullstack </p>
+            <p class="small text-secondary">Professor Celso Barreto </p>
+            <hr class="w-25 mx-auto bg-secondary">
+            <p class="small mb-0">© 2026 - Atividade de Fixação de Bootstrap</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/bootstrap.bundle.min.js"></script>
+</body>
+</html>
